@@ -8,7 +8,7 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6.svg)](https://www.typescriptlang.org/)
 [![Python SDK](https://img.shields.io/badge/PyPI-kazi--bench-3776AB.svg)](https://pypi.org/project/kazi-bench/)
-[![Live Leaderboard](https://img.shields.io/badge/Leaderboard-Live%20Dashboard-10B981.svg)](https://mosetireagan.github.io/KaziAI-Bench/)
+[![Dashboard demo](https://img.shields.io/badge/Dashboard-Sample%20Data-10B981.svg)](https://mosetireagan.github.io/KaziAI-Bench/)
 
 *Measure whether autonomous AI agents can actually complete real, multi-step engineering tasks safely, efficiently, and recover when things go wrong.*
 
@@ -69,7 +69,7 @@ pnpm bench doctor
 ### 2. Run an Evaluation
 
 ```bash
-# List all 10 out-of-the-box benchmark tasks
+# List the available benchmark tasks
 pnpm bench list
 
 # Execute an evaluation against a specific task
@@ -94,13 +94,16 @@ Launch the React + Tailwind visualization dashboard:
 pnpm --filter @kazi-ai/web dev
 ```
 
-Navigate to `http://localhost:3000` to browse the **Live Leaderboard**, **Run History**, **Step-by-Step Trajectory Explorer**, and **Differential Regression Matrix**.
+Navigate to `http://localhost:3000` to browse the **Sample Leaderboard**, **Run History**, **Step-by-Step Trajectory Explorer**, and **Differential Regression Matrix**.
+
+The dashboard currently uses illustrative fixtures from `apps/web/src/data.ts`. Its rankings, scores, costs, run histories, and trajectories are sample data, not measured model benchmark results. The static demo is not connected to evaluation storage; use the CLI to collect actual run results.
+
 
 ---
 
 ## Benchmark Suite Catalog
 
-KaziAI Bench ships with 10 genuinely executable benchmark tasks with realistic repository fixtures:
+KaziAI Bench currently ships with 50 executable benchmark task definitions. The table below shows ten examples with repository fixtures:
 
 | Task ID | Category | Difficulty | Description | Deterministic Verifier |
 |---|---|---|---|---|

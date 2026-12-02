@@ -19,7 +19,7 @@ export function App() {
           <div>
             <div className="font-bold text-lg leading-none tracking-tight flex items-center gap-2">
               KaziAI Bench
-              <span className="text-xs bg-blue-500/10 text-blue-400 border border-blue-500/30 px-2 py-0.5 rounded-full font-mono font-medium">v1.0.0</span>
+              <span className="text-xs bg-blue-500/10 text-blue-400 border border-blue-500/30 px-2 py-0.5 rounded-full font-mono font-medium">Sample data</span>
             </div>
             <div className="text-xs text-gray-400 mt-0.5">The Agent Reliability & Execution Benchmark</div>
           </div>
@@ -72,6 +72,11 @@ export function App() {
 
       {/* Main Container */}
       <main className="flex-1 max-w-7xl w-full mx-auto p-6">
+        <aside aria-label="Sample data disclosure" className="mb-6 rounded-xl border border-amber-500/40 bg-amber-950/30 p-4 text-sm text-amber-100">
+          <strong>Sample data.</strong> This dashboard is an interactive demonstration. Model rankings, scores,
+          costs, run histories, and trajectories are illustrative fixtures, not measured benchmark results.
+          Run the CLI against your own agents to collect actual evaluation data.
+        </aside>
         {activeTab === "overview" && (
           <div className="space-y-6">
             {/* KPI Cards */}
@@ -84,17 +89,17 @@ export function App() {
                 </div>
               </div>
               <div className="bg-gray-900/60 border border-gray-800 rounded-xl p-5">
-                <div className="text-gray-400 text-xs font-semibold uppercase tracking-wider">Total Evaluated Runs</div>
+                <div className="text-gray-400 text-xs font-semibold uppercase tracking-wider">Example Evaluated Runs</div>
                 <div className="text-3xl font-bold text-white mt-1">142</div>
-                <div className="text-xs text-gray-400 mt-2">Across 6 Frontier Models</div>
+                <div className="text-xs text-gray-400 mt-2">Illustrative data only</div>
               </div>
               <div className="bg-gray-900/60 border border-gray-800 rounded-xl p-5">
-                <div className="text-gray-400 text-xs font-semibold uppercase tracking-wider">Pass Rate Average</div>
+                <div className="text-gray-400 text-xs font-semibold uppercase tracking-wider">Example Pass Rate</div>
                 <div className="text-3xl font-bold text-emerald-400 mt-1">68.4%</div>
                 <div className="text-xs text-gray-400 mt-2">Weighted Reliability Score</div>
               </div>
               <div className="bg-gray-900/60 border border-gray-800 rounded-xl p-5">
-                <div className="text-gray-400 text-xs font-semibold uppercase tracking-wider">Avg Recovery Rate</div>
+                <div className="text-gray-400 text-xs font-semibold uppercase tracking-wider">Example Recovery Rate</div>
                 <div className="text-3xl font-bold text-blue-400 mt-1">54.2%</div>
                 <div className="text-xs text-gray-400 mt-2">Self-correction upon error</div>
               </div>

@@ -1,4 +1,4 @@
-name: Deploy Public Live Benchmark Leaderboard
+name: Deploy Benchmark Dashboard Demo
 
 on:
   push:
